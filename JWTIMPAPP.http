@@ -1,0 +1,6 @@
+@JWTIMPAPP_HostAddress = http://localhost:5008
+
+GET {{JWTIMPAPP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
